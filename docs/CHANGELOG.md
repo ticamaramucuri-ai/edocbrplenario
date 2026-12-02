@@ -6,6 +6,7 @@ documentação e verificação reproduzível.
 
 ## [Não lançado] — Desenvolvimento contínuo
 
+- Impressão dos relatórios passa a usar sempre papel claro: a regra de impressão redefine as variáveis de cor do tema, corrigindo páginas em branco ou ilegíveis quando o sistema está no tema escuro.
 - Diário local passa a validar concessão de autoridade assinada e a persistir por sessão a maior época aceita; reabertura recusa época antiga ou conteúdo divergente na mesma época. A autorização de atos e a reconciliação seguem pendentes.
 - Rota `/` deixa de mostrar por instantes o esqueleto claro do painel no refresh; o HTML inicial exibe espera escura com a marca do Plenário. Teste de navegador confere o primeiro quadro sem JavaScript.
 - Cabeçalho da landing simplificado: as variantes clara/escura da marca agora trazem uma única assinatura edocBR Plenário; removidas a faixa técnica, a marca duplicada e opções repetidas do hero. Navegação reduzida e menu móvel verificado no navegador; login e sidebar usam a mesma assinatura.

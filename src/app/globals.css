@@ -152,6 +152,34 @@
 }
 
 @media print {
+  /*
+   * Impressão sempre em papel claro, qualquer que seja o tema da tela.
+   * Sem esta troca de variáveis o tema escuro imprime texto claro sobre
+   * fundo claro (ou preto sobre azul-marinho, com "gráficos de plano de
+   * fundo" ligados) e a página sai ilegível/branca.
+   */
+  :root,
+  .dark {
+    color-scheme: light;
+    --background: #ffffff;
+    --foreground: #111111;
+    --card: #ffffff;
+    --card-foreground: #111111;
+    --popover: #ffffff;
+    --popover-foreground: #111111;
+    --primary: #111111;
+    --primary-foreground: #ffffff;
+    --secondary: #f4f4f4;
+    --secondary-foreground: #111111;
+    --muted: #f4f4f4;
+    --muted-foreground: #4a4a4a;
+    --accent: #f4f4f4;
+    --accent-foreground: #111111;
+    --destructive: #b52f42;
+    --border: #b3b3b3;
+    --input: #b3b3b3;
+    --ring: #111111;
+  }
   .report-print-new-page {
     break-before: page !important;
     page-break-before: always !important;
@@ -160,9 +188,10 @@
   [data-sonner-toaster] {
     display: none !important;
   }
+  html,
   body {
-    background: white !important;
-    color: black !important;
+    background: #fff !important;
+    color: #111 !important;
   }
 }
 
